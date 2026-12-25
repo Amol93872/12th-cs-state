@@ -41,3 +41,12 @@ int main()
 
     return 0;
 }
+
+
+
+
+// - Addition – Class name.
+// - n1, n2 – Objects.
+// - operator + – Overloaded operator function.
+// - n1 + n2 – Calls the overloaded operator.
+// - a + obj.a – Adds the two numbers.
