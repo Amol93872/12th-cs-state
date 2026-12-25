@@ -1,35 +1,43 @@
+// 1. What is Operator Overloading?
+// Operator overloading is a feature in C++ that allows us to give a special meaning to an existing operator when working with objects of a class.
 
-#include <iostream>          // Header file for input and output
-using namespace std;         // Allows us to use cout and cin directly
+// Example: We can use the + operator to add two objects.    
+#include <iostream>
+using namespace std;
 
-class Addition               // Create a class named Addition
+// Creating a class
+class Addition
 {
     public:
-        int a, b;            // Declare two integer variables
+        int a;
 
-        void getData()       // Member function to accept input
+        // Function to accept a number
+        void getData()
         {
-            cout << "Enter two numbers: ";  // Ask the user to enter numbers
-            cin >> a >> b;                  // Accept two numbers
+            cout << "Enter a number: ";
+            cin >> a;
         }
 
-        // Overload the + operator
+        // Overloading the + operator
         void operator + (Addition obj)
         {
-            int sum = a + obj.a;    // Add the values of both objects
-            cout << "Sum = " << sum; // Display the sum
+            // Adding two object values
+            cout << "Sum = " << a + obj.a;
         }
 };
 
-int main()                    // Main function: program execution starts here
+// Main function
+int main()
 {
-    Addition obj1, obj2;      // Create two objects of the Addition class
+    // Creating two objects
+    Addition n1, n2;
 
-    obj1.getData();           // Accept two numbers using obj1
+    // Accepting numbers
+    n1.getData();
+    n2.getData();
 
-    obj2.a = 0;               // Assign 0 to the variable a of obj2
+    // Calling overloaded + operator
+    n1 + n2;
 
-    obj1 + obj2;              // Call the overloaded + operator
-
-    return 0;                 // End the program successfully
+    return 0;
 }
