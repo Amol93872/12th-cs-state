@@ -1,23 +1,30 @@
-#include <iostream>
-using namespace std;
 
-int main()
+#include <iostream>          // Header file for input and output
+using namespace std;         // Allows us to use cout without writing std::
+
+int main()                   // Main function: execution starts here
 {
-  int terms = 15;                  // Set the number of terms to 15
-  int first = 0, second = 1, next; // Initialize the first two terms
+    // Declare three integer variables
+    int a = 0, b = 1, c;
 
-  // Print the first two terms of the Fibonacci series
-  cout << "Fibonacci series of 15 terms: " << first << " " << second << " ";
+    // Display the heading
+    cout << "Fibonacci Series: ";
 
-  // For loop to generate the Fibonacci series from the 3rd term to the 15th term
-  for (int i = 3; i <= terms; i++)
-  {
-    next = first + second; // Calculate the next term
-    cout << next << " ";   // Print the next term
-    first = second;        // Update the first term
-    second = next;         // Update the second term
-  }
+    // For loop to display the first 15 terms
+    for(int i = 1; i <= 15; i++)
+    {
+        // Display the current value of a
+        cout << a << " ";
 
-  cout << endl; // New line after the series
-  return 0;     // End of the program
+        // Add the previous two numbers and store the result in c
+        c = a + b;
+
+        // Assign the value of b to a
+        a = b;
+
+        // Assign the value of c to b
+        b = c;
+    }
+
+    return 0;                 // End the program successfully
 }
